@@ -40,8 +40,8 @@ java {
 }
 
 node {
-    version = "24.16.0"
-    npmVersion = "11.13.0"
+    version = "26.15.1"
+    npmVersion = "11.21.3"
     download = true
     nodeProjectDir = file("${project.projectDir}/src/angular")
 }

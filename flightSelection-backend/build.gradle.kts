@@ -26,8 +26,8 @@ dependencies {
 }
 
 node {
-    version = "22.16.0"
-    npmVersion = "10.9.2"
+    version = "26.15.1"
+    npmVersion = "11.21.3"
     download = true
     nodeProjectDir = file("${project.projectDir}/src/nestjs")
 }
