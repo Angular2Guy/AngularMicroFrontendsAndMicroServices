@@ -31,7 +31,7 @@ import { BookingModule } from './booking.module';
     synchronize: true,
   }), ServeStaticModule.forRoot({
     rootPath: join(__dirname, '..', 'static'),
-    exclude: ['/rest/(.*)'],
+    exclude: ['/rest/*path'],
   }), FlightModule, BookingModule,ConfigModule.forRoot()],  
 })
 export class AppModule {}
